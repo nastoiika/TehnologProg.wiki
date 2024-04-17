@@ -12,7 +12,9 @@
 
 ## Ход работы
 ## Репозиторий
-![image](https://github.com/Artem-43/TaMP/assets/146527663/027d83e3-e8a0-40a4-9432-6e58befb2a31)
+![тимп](https://github.com/nastoiika/TehnologProg/assets/146527663/a8db4446-497c-4476-888e-93abc614abbd)
+
+
 
 main - последняя рабочая версия
 
