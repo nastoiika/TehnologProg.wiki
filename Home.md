@@ -11,6 +11,10 @@
 ## Документация
 
 ## Ход работы
+## Диаграмма классов
+![тимп](https://github.com/nastoiika/TehnologProg/blob/documantations/диаграмма%20классов.png)
+## UseCase
+![тимп](https://github.com/nastoiika/TehnologProg/blob/documantations/UseCase.png)
 ## Репозиторий
 ![тимп](https://github.com/nastoiika/TehnologProg/assets/146527663/a8db4446-497c-4476-888e-93abc614abbd)
 
