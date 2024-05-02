@@ -11,6 +11,7 @@
 ## Документация
 
 ## Ход работы
+05.04-10.04 создание github и страница wiki. Описан репозиторий.
 ## Диаграмма классов
 ![тимп](https://github.com/nastoiika/TehnologProg/blob/documantations/диаграмма%20классов.png)
 ## UseCase
