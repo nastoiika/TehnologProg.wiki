@@ -56,3 +56,6 @@ database - работа с базой данных
 Гертнер Андрей https://docs.google.com/spreadsheets/d/1UK8TYQjT0DpN7k22n1WrfGme0_9eDSwF/edit?usp=sharing&ouid=101257020819076451360&rtpof=true&sd=true
 
 Иванова Анастасия https://docs.google.com/document/d/1g3yUodCIgugsPFazKmWRixKvAkAKNyITp2f-4Yqywgw/edit?usp=sharing
+
+Архипов Артём https://docs.google.com/document/d/1N9ExRTOOh0u0knmIXNYLWAZ94GhleblI/edit?usp=sharing&ouid=100581715111824989248&rtpof=true&sd=true
+
