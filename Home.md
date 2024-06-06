@@ -32,8 +32,6 @@
 ## Репозиторий
 ![тимп](https://github.com/nastoiika/TehnologProg/assets/146527663/a8db4446-497c-4476-888e-93abc614abbd)
 
-## Тест-кейс и дефект
-Гертнер Андрей https://docs.google.com/spreadsheets/d/1UK8TYQjT0DpN7k22n1WrfGme0_9eDSwF/edit?usp=sharing&ouid=101257020819076451360&rtpof=true&sd=true
 
 main - последняя рабочая версия
 
@@ -46,3 +44,5 @@ server - разработка серверной части
 database - работа с базой данных
 
 
+## Тест-кейс и дефект
+Гертнер Андрей https://docs.google.com/spreadsheets/d/1UK8TYQjT0DpN7k22n1WrfGme0_9eDSwF/edit?usp=sharing&ouid=101257020819076451360&rtpof=true&sd=true
